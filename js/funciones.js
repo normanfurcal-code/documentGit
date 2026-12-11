@@ -2,8 +2,7 @@ function sumar() {
     var xhttp = new XMLHttpRequest();
             xhttp.onreadystatechange = function() {
             if (this.readyState == 4 && this.status == 200) {
-                    document.getElementById("res").innerHTML =
-                            "El de la suma realizada es:    "+this.responseText;
+                    document.getElementById("res").innerHTML = "El de la suma realizada es: "+this.responseText;
             }
     };
     var num1 = document.getElementById("num1").value;
